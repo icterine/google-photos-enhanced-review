@@ -16,6 +16,8 @@ In your browser, utilizing Google Photos' undocumented web API (powered by [Goog
 ## Features & Shortcuts
 
 - **3-Photo View**: See the previous, current, and next photo side-by-side.
+- **Sliding Carousel**: Silky-smooth CSS transitions when navigating between photos.
+- **Deep Linking**: Click on any photo in your Google Photos grid to open it, then click "Start Compare Mode" to instantly jump the API to that exact date in your timeline!
 - **Fast Navigation**: Use `ArrowLeft` and `ArrowRight` to shift the view one photo at a time.
 - **Fast Delete**: Press `Spacebar` to instantly delete the middle photo.
 - **Exit Mode**: Press `Escape` to close the comparison overlay.
