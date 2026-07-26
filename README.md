@@ -6,6 +6,9 @@ Quickly review and organize your media through a side-by-side comparison overlay
 
 In your browser, utilizing Google Photos' undocumented web API (powered by [Google-Photos-Toolkit](https://github.com/xob0t/Google-Photos-Toolkit)). It provides a full-screen 3-photo view to compare sequential photos side-by-side, allowing you to instantly delete bad shots using keyboard shortcuts without any confirmation prompts.
 
+<img width="1901" height="855" alt="image" src="https://github.com/user-attachments/assets/5e1c3e6e-cd1f-43b0-8ed5-3c3dbd8894d4" />
+
+
 ## How To Install
 
 1. Install the [Tampermonkey](https://www.tampermonkey.net/) extension for your browser.
