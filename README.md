@@ -8,10 +8,10 @@ In your browser, utilizing Google Photos' undocumented web API (powered by [Goog
 
 ## How To Install
 
-1. Install [Tampermonkey](https://www.tampermonkey.net/) userscript manager for your browser.
-2. Open the [google_photos_enhanced_review.user.js](google_photos_enhanced_review.user.js) file from this repository.
-3. Copy the script content, create a new script in Tampermonkey, and paste the code.
-4. Save and open Google Photos.
+1. Install the [Tampermonkey](https://www.tampermonkey.net/) extension for your browser.
+2. Click here to install the script: **[Install Google Photos Enhanced Review](https://github.com/icterine/google-photos-enhanced-review/releases/latest/download/google_photos_enhanced_review.user.js)**
+3. Tampermonkey will open a new tab. Click **Install**.
+4. Open [Google Photos](https://photos.google.com).
 
 ## Features & Shortcuts
 
